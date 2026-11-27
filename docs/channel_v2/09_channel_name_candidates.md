@@ -51,3 +51,26 @@
 4. Live Science — https://www.livescience.com/10844-study-reveals-create-brand-names.html
 5. VUB SMIT Policy Brief 94 — https://smit.research.vub.be/en/policy-brief-94-rightsizing-brand-names-the-effects-of-brand-name-length-on-brand-name-attitude-and
 6. 브런치 — https://brunch.co.kr/@yuntae/245
+
+---
+
+## 결정: 바지런 (2026-11-27, 대표 "바지런 귀여운뎅")
+
+### 핸들(@) 확인 (세션 브라우저로 직접 접속)
+| 핸들 | 유튜브 | 틱톡 | 인스타 |
+|---|---|---|---|
+| @bajirun | 사용 중 | 비어 있음 | 확인 못 함 (429 차단) |
+| @bazirun | 사용 중 | 비어 있음 | 확인 못 함 |
+| **@bajireon** (국어 로마자 표기) | **비어 있음** | **비어 있음** | 확인 못 함 |
+| @bajirun.log | 비어 있음 | 비어 있음 | 확인 못 함 |
+| @hellobajirun | 비어 있음 | 비어 있음 | 확인 못 함 |
+
+- 추천 핸들: **@bajireon** (세 플랫폼 통일). 인스타에서 막히면 @bajirun.log
+- 인스타는 로그인 없이 확인이 막혀서 대표가 앱에서 직접 확인 필요
+
+### 상표
+- 웹 검색으로는 "바지런" 상표 정보를 찾지 못함 (미확인) → 키프리스에서 직접 검색 필요
+- "바지런"은 사전에 있는 일반 단어(부지런의 작은말)라 상표 심사에서 식별력이 문제될 수 있음 → 출원 시 로고(디자인)와 함께 내는 방법을 변리사와 상담
+
+### 프로필 이미지
+- `assets/profile/profile_bajireon_green.png` (딥그린 + 아이보리), `profile_bajireon_cream.png` (크림 + 딥그린), 미리보기 `profile_bajireon_preview.png`
