@@ -231,3 +231,8 @@
 - 프로필 이미지: `assets/profile/profile_bajireon_green.png`, `profile_bajireon_cream.png`
 - "보민"은 채널명 대신 영상 속 호칭·끝인사로 살리기
 - 대표가 유튜브 채널 이름·핸들 칸에 실제로 넣어 통과하는지 확인 필요
+
+### 계정 적용 (2026-12-01)
+- 유튜브: 채널 이름 "바지런" 입력 → **통과** (대표 확인)
+- 인스타: @bajireon은 이미 있음 → **@bajirun.log**로 변경 (대표)
+- 권장: 유튜브·틱톡 핸들도 **@bajirun.log로 통일**. 같은 아이디를 모든 플랫폼에 쓰면 한 이름만 기억하면 찾을 수 있음 [Brandwatch](https://www.brandwatch.com/social-media-glossary/social-media-handle/), [Backstage](https://www.backstage.com/magazine/article/instagram-username-ideas-80384/). 2026-12-01 재확인 결과 @bajirun.log는 유튜브·틱톡 모두 비어 있음
